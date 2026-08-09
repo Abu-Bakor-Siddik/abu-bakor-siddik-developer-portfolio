@@ -7,7 +7,7 @@ import { ArrowUpRight, Star } from 'lucide-react'
 import SectionHeading from '@/components/SectionHeading'
 import { Github } from '@/components/icons'
 
-const FILTERS = ['All', 'Web', 'AI', 'Full Stack']
+const FILTERS = ['All', 'WebApp', 'Ecommerce', 'Edu']
 
 export default function Projects({ data }) {
   const [filter, setFilter] = useState('All')
