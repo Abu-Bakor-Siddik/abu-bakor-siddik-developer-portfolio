@@ -1,0 +1,127 @@
+{
+  "personal": {
+    "name": "Abu Bakor Siddik",
+    "fullName": "Abu Bakor Siddik",
+    "role": "AI-Powered MERN Stack Web Developer",
+    "location": "Bangladesh",
+    "email": "abu.bakor.cse1100@gmail.com",
+    "profileImage": "/profile/profile.png",
+    "resume": "/resume/resume.pdf"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Abu Bakor Siddik",
+    "headline": "AI-Powered Web Developer building modern digital experiences.",
+    "description": "I build modern web applications with the MERN stack and Next.js, and I explore how artificial intelligence can improve the way software is designed, written, and shipped. My focus is turning practical ideas into fast, thoughtful products.",
+    "primaryButton": "View My Work",
+    "secondaryButton": "Let's Talk",
+    "stack": ["Next.js", "React", "Node.js", "MongoDB", "Python", "AI / ML"]
+  },
+  "socials": [
+    { "name": "GitHub", "url": "https://github.com/Abu-Bakor-Siddik", "icon": "Github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/abu-bakor-siddik-shuvo/", "icon": "Linkedin" },
+    { "name": "Email", "url": "mailto:abu.bakor.cse1100@gmail.com", "icon": "Mail" }
+  ],
+  "about": {
+    "title": "About Me",
+    "description": "I'm a Computer Science & Engineering student and web developer who enjoys building software that solves real problems. I work primarily across the modern JavaScript ecosystem  React, Next.js, and the MERN stack  while continuously exploring machine learning, data science, and applied AI. I care about clean architecture, readable code, and interfaces that feel effortless to use. Rather than treating AI as a novelty, I use it as a tool to design and develop better software, faster.",
+    "highlights": [
+      { "label": "CSE Student", "detail": "Computer Science & Engineering", "icon": "GraduationCap" },
+      { "label": "Web Developer", "detail": "MERN & Next.js", "icon": "Code2" },
+      { "label": "AI Enthusiast", "detail": "ML, NLP & Data Science", "icon": "BrainCircuit" },
+      { "label": "Builder", "detail": "Projects & Open Source", "icon": "Rocket" }
+    ]
+  },
+  "skills": {
+    "Frontend": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS", "Bootstrap", "DaisyUI","HeroUI"],
+    "Backend": ["Node.js", "Express.js","BetterAuth","JWT","Firebase"],
+    "Database": ["MongoDB", "MySQL"],
+    "Languages": ["JavaScript", "Python", "C", "C++", "SQL"],
+    "Tools": ["Git", "GitHub", "Vercel", "Netlify", "WordPress","Figma","Notion","Adobe After Effect","Adobe Photoshop", "VS Code","CloudFare"],
+    "AI & Data": ["Pytorch","Pandas","Numpy","Matplotlib","NLP", "Computer Vision", "Data Science"]
+  },
+  "experience": [
+    {
+      "company": "PR4U",
+      "role": "Head of Technical & Web Team",
+      "period": "Present",
+      "location": "Bangladesh",
+      "summary": "Leading the technical and web team, coordinating development work and running knowledge-sharing sessions across the team.",
+      "responsibilities": [
+        "Leading technical and web initiatives across the team",
+        "Website development and ongoing maintenance",
+        "WordPress management and content operations",
+        "Website performance optimization",
+        "SEO improvements and best practices",
+        "Running AI and prompt engineering sessions",
+        "Conducting web development sessions",
+        "Live streaming and broadcasting support",
+        "Coordinating the technical team"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "qurbani-hut",
+      "title": "Qurbani Hut",
+      "description": "A livestock marketplace for browsing and booking Qurbani animals (cows, goats & more) with Better Auth authentication and MongoDB. Built with Next.js 16.",
+      "image": "/projects/qurbani-hut.png",
+      "technologies": ["Next.js", "React", "Tailwind CSS","BetterAuth","HeroUI"],
+      "category": "Ecommerce",
+      "github": "https://github.com/Abu-Bakor-Siddik/qurbani-hut",
+      "live": "https://qurbani-hut-henna.vercel.app",
+      "featured": true
+    },
+    {
+      "id": "Book_Vibe",
+      "title": "Book Vibe",
+      "description": "A React book-discovery app for tracking your reading and wishlist — browse books, sort by pages or rating, and switch between Read List and Wish List views.",
+      "image": "/projects/book-vibe.png",
+      "technologies": ["React", "react-router","vite","DaisyUI"],
+      "category": "Edu",
+      "github": "https://github.com/Abu-Bakor-Siddik/Book_Vibe",
+      "live": "https://book-vibe-shuvo.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "DigiTools-Platform",
+      "title": "DigiTools Platform",
+      "description": "A digital marketplace for premium productivity tools — browse products, add to cart with live pricing, and get toast feedback on cart actions. Built with React, Vite, Tailwind & DaisyUI.",
+      "image": "/projects/digitools-platform.png",
+      "technologies": ["React", "react-icons", "vite"],
+      "category": "Ecommerce",
+      "github": "hhttps://github.com/Abu-Bakor-Siddik/DigiTools-Platform",
+      "live": "https://digitools-platform-shuvo.netlify.app/",
+      "featured": true
+    },
+    {
+      "id": "keen-keeper",
+      "title": "Keen Keeper",
+      "description": "A personal relationship management app to log check-ins, track interaction timelines, and keep close relationships from slipping through the cracks. Built with Next.js, React, and Recharts.",
+      "image": "/projects/keen-keeper.png",
+      "technologies": ["Next.js", "React-toastify", "Reactjs","rechart"],
+      "category": "WebApp",
+      "github": "https://github.com/Abu-Bakor-Siddik/keen-keeper",
+      "live": "https://keen-keeper-one-tan.vercel.app",
+      "featured": true
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Liberal Arts Bangladesh (ULAB)",
+      "degree": "B.Sc. in Computer Science & Engineering",
+      "location": "Dhaka, Bangladesh",
+      "summary": "Studying core computer science alongside modern software engineering, with a growing focus on web development and applied artificial intelligence."
+    }
+  ],
+  "blog": [
+    {
+      "title": "Why AI-Powered Web Developers Are Better Than Vibe Coders",
+      "slug": "ai-powered-web-developers-vs-vibe-coders",
+      "date": "2026-05-08",
+      "category": "AI & Development",
+      "excerpt": "There is a real difference between developers who understand what they build and those who simply prompt their way through. Here's why AI is most powerful in the hands of someone who knows the fundamentals.",
+      "image": "/blog/ai-vs-vibe.png",
+      "url": "https://pr4ulab.com/blogs/"
+    }
+  ]
+}
